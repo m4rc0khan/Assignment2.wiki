@@ -19,7 +19,9 @@ Welcome to the Assignment2 wiki!
 두 파일명은 text1 text2가 되어야 합니다. 확장자가 반드시 없어야 한다는 것에 주의하십시오.
 
 
-위 프로그램은 ubuntu 환경에서 개발 되었으며, 언어는 C언어로 작성하였고 g++로 컴파일 하였습니다.
+위 프로그램은 ubuntu 환경에서 개발 되었으며,
+
+언어는 C언어로 작성하였고 g++로 컴파일 하였습니다.
 
 
 #include <stdio.h>
